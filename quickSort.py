@@ -27,9 +27,10 @@ def quick_sort(items, low=0, high=None):
         quick_sort(items, split+1, high)
 
 
-data = [7, 2, 9, 4, 4, 1, 8, 2]
+import random; data = [random.randint(0, 1000) for _ in range(100)]
+print("unsorted data:", data)
 quick_sort(data)
-print(data)
+print("\nsorted data: ", data)
 
 
 
